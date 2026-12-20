@@ -10,7 +10,7 @@ parse_config:
     '&mkp MB4': 戻る
     '&mkp MB5': 進む
     '&tog_ls': Layout Shift
-    '&kp LG(L)': 画面 ロック
+    '&kp SCROLLLOCK': ScrLk
     '&kp PRINTSCREEN': PrtSc
     # モジュールの小さいキーに収まるよう短くする
     '&kp LEFT': ←
