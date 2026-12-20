@@ -30,6 +30,7 @@
 //     左右どちらのエンコーダも同じ動き。
 //     sensor-rotate の bindings は (時計回り, 反時計回り) の順だが、このエンコーダの配線では
 //     向きが逆に届くため、左回りの動作を先に書いている。
+//   コンボ: 左下段の FUNC_NUM と Win の同時押しで Alt+` (IME 切替)。
 //   &tog_ls (layout-shift の切り替え) は FUNC_NUM の E の位置。
 //   BT_CLR は Nickey44A と同じく誤爆防止のため割り当てていない (消したいときは settings_reset)。
 //   ZMK Studio はロック無し (CONFIG_ZMK_STUDIO_LOCKING=n) なので &studio_unlock は置いていない。
@@ -85,6 +86,17 @@
 };
 
 / {
+    combos {
+        compatible = "zmk,combos";
+
+        // 左下段の一番左 (FUNC_NUM) とその右 (Win) の同時押しで Alt+` (IME 切替)。
+        combo_ime {
+            timeout-ms = <50>;
+            key-positions = <36 37>;
+            bindings = <&kp LA(GRAVE)>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 

@@ -236,3 +236,6 @@ layers:
   - {t: ▽, type: trans}
   - ''
   - ''
+combos:
+- p: [36, 37]
+  k: IME

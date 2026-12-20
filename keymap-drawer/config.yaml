@@ -11,6 +11,7 @@ parse_config:
     '&mkp MB5': 進む
     '&tog_ls': Layout Shift
     '&kp SCROLLLOCK': ScrLk
+    '&kp LA(GRAVE)': IME
     '&kp PRINTSCREEN': PrtSc
     # モジュールの小さいキーに収まるよう短くする
     '&kp LEFT': ←
