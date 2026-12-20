@@ -7,6 +7,8 @@ parse_config:
     '&mkp MB1': 左 クリック
     '&mkp MB2': 右 クリック
     '&mkp MB3': 中 クリック
+    '&mkp MB4': 戻る
+    '&mkp MB5': 進む
     '&tog_ls': Layout Shift
     # モジュールの小さいキーに収まるよう短くする
     '&kp LEFT': ←

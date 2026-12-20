@@ -17,7 +17,8 @@
 //   内側キー (Win と /) ..... MKB には無いので最下段に置いている
 //                             左下段 Alt Win [Alt] / 右下段 [GRAVE/FUNC_NUM] / Alt
 //   H 長押し ................ Nickey44A の ARROW の代わりに MOUSE。
-//                             矢印の位置 (← ↓ →) が 左 / 中 / 右クリック。
+//                             矢印の位置 (← ↓ →) が 左 / 中 / 右クリック、
+//                             左クリックの上が 戻る (MB4)、右クリックの上が 進む (MB5)。
 //                             (矢印はデフォルトでスティックに割り当てられているため)
 //
 // MKB 固有:
@@ -95,7 +96,7 @@
         layer_3 {
             display-name = "MOUSE";
             bindings = <
-&kp ESCAPE    &none         &none         &none         &none         &none         &none         &none         &none         &none         &none         &none
+&kp ESCAPE    &none         &none         &none         &none         &none         &none         &mkp MB4      &none         &mkp MB5      &none         &none
 &trans        &none         &none         &none         &none         &none         &none         &mkp MB1      &mkp MB3      &mkp MB2      &none         &none
 &trans        &none         &none         &none         &none         &none         &none         &none         &none         &none         &none         &none
 &none         &none         &trans        &none         &kp LEFT_GUI  &none         &none         &none         &none         &none
