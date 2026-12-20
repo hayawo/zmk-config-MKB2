@@ -99,7 +99,7 @@
 &kp ESCAPE    &none         &none         &none         &none         &none         &none         &mkp MB4      &none         &mkp MB5      &none         &none
 &trans        &none         &none         &none         &none         &none         &none         &mkp MB1      &mkp MB3      &mkp MB2      &none         &none
 &trans        &none         &none         &none         &none         &none         &none         &none         &none         &none         &none         &none
-&none         &none         &trans        &none         &kp LEFT_GUI  &none         &none         &none         &none         &none
+&none         &trans        &trans        &none         &kp LEFT_GUI  &none         &none         &none         &none         &none
 &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans
 &none         &none
             >;
