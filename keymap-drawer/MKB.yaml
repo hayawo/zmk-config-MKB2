@@ -37,7 +37,7 @@ layers:
   - J
   - B
   - \
-  - LEFT ALT
+  - FUNC_NUM
   - LEFT WIN
   - LEFT ALT
   - ␣
@@ -45,8 +45,8 @@ layers:
   - BSPC
   - ⏎
   - {t: '`', h: FUNC_NUM}
-  - /
-  - RIGHT ALT
+  - 画面 ロック
+  - PrtSc
   - ←
   - ↑
   - ␣
@@ -103,7 +103,7 @@ layers:
   - {type: held}
   - DEL
   - SCROLLLOCK
-  - PRINTSCREEN
+  - PrtSc
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -155,14 +155,14 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - LEFT GUI
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}

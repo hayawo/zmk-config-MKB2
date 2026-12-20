@@ -14,8 +14,9 @@
 //                             Space SYMBOL / BS Enter は親指キー (x4.75 x5.75 / x10.25 x11.25)。
 //                             x3.35 はエンコーダ、x12.6 はトラックボールのモジュールで塞がるため、
 //                             Alt と GRAVE/FUNC_NUM は最下段に置いている (この 2 か所は &none)。
-//   内側キー (Win と /) ..... MKB には無いので最下段に置いている
-//                             左下段 Alt Win [Alt] / 右下段 [GRAVE/FUNC_NUM] / Alt
+//   内側キー (Win) .......... MKB には無いので左下段に置いている
+//                             左下段 FUNC_NUM Win [Alt] / 右下段 [GRAVE/FUNC_NUM] 画面ロック PrintScreen
+//                             (/ は SYMBOL レイヤーで入力する)
 //   H 長押し ................ Nickey44A の ARROW の代わりに MOUSE。
 //                             矢印の位置 (← ↓ →) が 左 / 中 / 右クリック、
 //                             左クリックの上が 戻る (MB4)、右クリックの上が 進む (MB5)。
@@ -57,7 +58,7 @@
 &kp ESC               &kp Q                 &kp L                 &kp U                 &kp COMMA             &kp PERIOD            &kp F                 &kp W                 &kp R                 &kp Y                 &kp P                 &kp EQUAL
 &kp LEFT_CONTROL      &kp E                 &kp I                 &kp A                 &kp O                 &kp MINUS             &kp K                 &kp T                 &kp N                 &kp S                 &lt MOUSE H           &kp SQT
 &kp LSHFT             &kp Z                 &kp X                 &kp C                 &kp V                 &kp SEMICOLON         &kp G                 &kp D                 &kp M                 &kp J                 &kp B                 &kp NON_US_BACKSLASH
-&kp LEFT_ALT          &kp LEFT_WIN          &kp LEFT_ALT          &kp SPACE             &mo SYMBOL            &kp BSPC              &kp ENTER             &lt FUNC_NUM GRAVE    &kp SLASH             &kp RIGHT_ALT
+&mo FUNC_NUM          &kp LEFT_WIN          &kp LEFT_ALT          &kp SPACE             &mo SYMBOL            &kp BSPC              &kp ENTER             &lt FUNC_NUM GRAVE    &kp LG(L)             &kp PRINTSCREEN
 &kp LEFT              &kp UP                &kp SPACE             &kp DOWN              &kp RIGHT             &kp HOME              &kp PG_UP             &kp ENTER             &kp PG_DN             &kp END
 &none                 &none
             >;
