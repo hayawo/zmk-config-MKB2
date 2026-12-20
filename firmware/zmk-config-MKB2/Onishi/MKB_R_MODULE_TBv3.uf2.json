@@ -1,11 +1,11 @@
 {
   "artifact": {
     "name": "MKB_R_MODULE_TBv3.uf2",
-    "sha256": "b188a255eb7d45562445f917876bff4dfe4fbb9c6a6bd01acd85b08bb3e33641"
+    "sha256": "ea6bebcf8bbe17eb6037f2cb3c6053d59587d61f1fcbd70c6639efaab04cc123"
   },
   "generated": {
     ".config": "4ee7ca2e474e9b15a80bacaac537e93970e97ab98df211217a8a4809d8ba35b3",
-    "zephyr.dts": "7978973ac79114182f9c93c53b8086cec676f446ef28612d4cb197ebe0e75b27"
+    "zephyr.dts": "cf76ebac219995c8f0e180e068116db55d96f35f49fd9242f65b23a48172935d"
   },
   "inputs": {
     "dependencies": {
@@ -323,7 +323,7 @@
       }
     },
     "source": {
-      "commit": "70103e057d511d6822c81a3d2b93f8c6fdc8b6d7",
+      "commit": "950a03c4ca9c4c563a38554b83f5d401b0122763",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -335,7 +335,7 @@
       "untracked": {}
     }
   },
-  "run_id": "50651527379",
+  "run_id": "50663007542",
   "schema": 1,
   "target": {
     "artifact-name": "MKB_R_MODULE_TBv3",
