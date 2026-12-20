@@ -11,9 +11,11 @@
 // Nickey44A との対応:
 //   3x6 の本体部分 ......... そのまま同じ
 //   親指 3 個 (左右) ........ 左: Alt Space SYMBOL / 右: BS Enter, タップ=GRAVE(半角/全角) 長押し=FUNC_NUM
-//                             (外側から 左 x3.35 / x4.75 / x5.75、右 x10.25 / x11.25 / x12.6 のキー)
-//   内側キー (Win と /) ..... MKB には無いので最下段の内側寄りのキーに置いている
-//                             左下段 Ctrl Alt [Win] / 右下段 [/] Alt Ctrl
+//                             Space SYMBOL / BS Enter は親指キー (x4.75 x5.75 / x10.25 x11.25)。
+//                             x3.35 はエンコーダ、x12.6 はトラックボールのモジュールで塞がるため、
+//                             Alt と GRAVE/FUNC_NUM は最下段に置いている (この 2 か所は &none)。
+//   内側キー (Win と /) ..... MKB には無いので最下段に置いている
+//                             左下段 Alt Win [Alt] / 右下段 [GRAVE/FUNC_NUM] / Alt
 //   H 長押し ................ Nickey44A の ARROW の代わりに MOUSE。
 //                             矢印の位置 (← ↓ →) が 左 / 中 / 右クリック。
 //                             (矢印はデフォルトでスティックに割り当てられているため)
@@ -51,12 +53,12 @@
         layer_0 {
             display-name = "BASE";
             bindings = <
-&kp ESC           &kp Q         &kp L         &kp U      &kp COMMA     &kp PERIOD          &kp F      &kp W      &kp R        &kp Y      &kp P           &kp EQUAL
-&kp LEFT_CONTROL  &kp E         &kp I         &kp A      &kp O         &kp MINUS           &kp K      &kp T      &kp N        &kp S      &lt MOUSE H     &kp SQT
-&kp LSHFT         &kp Z         &kp X         &kp C      &kp V         &kp SEMICOLON       &kp G      &kp D      &kp M        &kp J      &kp B           &kp NON_US_BACKSLASH
-&kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_WIN             &kp SPACE     &mo SYMBOL          &kp BSPC   &kp ENTER               &kp SLASH  &kp RIGHT_ALT   &kp RIGHT_CONTROL
-&kp LEFT          &kp UP        &kp SPACE     &kp DOWN   &kp RIGHT                                    &kp HOME   &kp PG_UP    &kp ENTER  &kp PG_DN       &kp END
-                                              &kp LEFT_ALT                                                       &lt FUNC_NUM GRAVE
+&kp ESC               &kp Q                 &kp L                 &kp U                 &kp COMMA             &kp PERIOD            &kp F                 &kp W                 &kp R                 &kp Y                 &kp P                 &kp EQUAL
+&kp LEFT_CONTROL      &kp E                 &kp I                 &kp A                 &kp O                 &kp MINUS             &kp K                 &kp T                 &kp N                 &kp S                 &lt MOUSE H           &kp SQT
+&kp LSHFT             &kp Z                 &kp X                 &kp C                 &kp V                 &kp SEMICOLON         &kp G                 &kp D                 &kp M                 &kp J                 &kp B                 &kp NON_US_BACKSLASH
+&kp LEFT_ALT          &kp LEFT_WIN          &kp LEFT_ALT          &kp SPACE             &mo SYMBOL            &kp BSPC              &kp ENTER             &lt FUNC_NUM GRAVE    &kp SLASH             &kp RIGHT_ALT
+&kp LEFT              &kp UP                &kp SPACE             &kp DOWN              &kp RIGHT             &kp HOME              &kp PG_UP             &kp ENTER             &kp PG_DN             &kp END
+&none                 &none
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
@@ -65,12 +67,12 @@
         layer_1 {
             display-name = "SYMBOL";
             bindings = <
-&kp TAB   &kp N1    &kp N2  &kp N3    &kp N4      &kp N5               &kp N6          &kp N7           &kp N8           &kp N9                &kp N0                 &kp DELETE
-&trans    &kp EXCL  &kp AT  &kp HASH  &kp DOLLAR  &kp PRCNT            &kp CARET       &kp AMPERSAND    &kp ASTRK        &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans
-&trans    &trans    &trans  &trans    &kp SLASH   &kp QUESTION         &kp TILDE       &kp LEFT_BRACE   &kp RIGHT_BRACE  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp SLASH
-&trans    &trans    &trans            &trans      &trans               &kp DEL         &kp SCROLLLOCK                    &trans                &trans                 &trans
-&trans    &trans    &trans  &trans    &trans                                           &trans           &trans           &trans                &trans                 &trans
-                            &trans                                                                      &kp PRINTSCREEN
+&kp TAB                &kp N1                 &kp N2                 &kp N3                 &kp N4                 &kp N5                 &kp N6                 &kp N7                 &kp N8                 &kp N9                 &kp N0                 &kp DELETE
+&trans                 &kp EXCL               &kp AT                 &kp HASH               &kp DOLLAR             &kp PRCNT              &kp CARET              &kp AMPERSAND          &kp ASTRK              &kp LEFT_PARENTHESIS   &kp RIGHT_PARENTHESIS  &trans
+&trans                 &trans                 &trans                 &trans                 &kp SLASH              &kp QUESTION           &kp TILDE              &kp LEFT_BRACE         &kp RIGHT_BRACE        &kp LEFT_BRACKET       &kp RIGHT_BRACKET      &kp SLASH
+&trans                 &trans                 &trans                 &trans                 &trans                 &kp DEL                &kp SCROLLLOCK         &kp PRINTSCREEN        &trans                 &trans
+&trans                 &trans                 &trans                 &trans                 &trans                 &trans                 &trans                 &trans                 &trans                 &trans
+&none                  &none
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
@@ -79,12 +81,12 @@
         layer_2 {
             display-name = "FUNC_NUM";
             bindings = <
-&kp ESCAPE    &kp F1        &kp F2        &kp F3        &kp F4        &kp F5             &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &kp F12
-&trans        &tog_ls       &trans        &trans        &trans        &trans             &trans  &trans  &trans  &trans  &trans   &kp F11
-&bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &kp CAPS           &trans  &trans  &trans  &trans  &trans   &trans
-&trans        &trans        &trans                      &trans        &trans             &trans  &trans          &trans  &trans   &trans
-&trans        &trans        &trans        &trans        &trans                                   &trans  &trans  &trans  &trans   &trans
-                                          &kp LEFT_GUI                                                   &trans
+&kp ESCAPE    &kp F1        &kp F2        &kp F3        &kp F4        &kp F5        &kp F6        &kp F7        &kp F8        &kp F9        &kp F10       &kp F12
+&trans        &tog_ls       &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &kp F11
+&bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &kp CAPS      &trans        &trans        &trans        &trans        &trans        &trans
+&trans        &trans        &kp LEFT_GUI  &trans        &trans        &trans        &trans        &trans        &trans        &trans
+&trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans
+&none         &none
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
@@ -93,12 +95,12 @@
         layer_3 {
             display-name = "MOUSE";
             bindings = <
-&kp ESCAPE  &none   &none   &none   &none         &none            &none   &none     &none     &none     &none   &none
-&trans      &none   &none   &none   &none         &none            &none   &mkp MB1  &mkp MB3  &mkp MB2  &none   &none
-&trans      &none   &none   &none   &none         &none            &none   &none     &none     &none     &none   &none
-&none       &none   &none           &none         &kp LEFT_GUI     &none   &none               &none     &none   &none
-&trans      &trans  &trans  &trans  &trans                                 &trans    &trans    &trans    &trans  &trans
-                                    &trans                                           &none
+&kp ESCAPE    &none         &none         &none         &none         &none         &none         &none         &none         &none         &none         &none
+&trans        &none         &none         &none         &none         &none         &none         &mkp MB1      &mkp MB3      &mkp MB2      &none         &none
+&trans        &none         &none         &none         &none         &none         &none         &none         &none         &none         &none         &none
+&none         &none         &trans        &none         &kp LEFT_GUI  &none         &none         &none         &none         &none
+&trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans        &trans
+&none         &none
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
