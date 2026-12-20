@@ -23,7 +23,11 @@
 //                             (矢印はデフォルトでスティックに割り当てられているため)
 //
 // MKB 固有:
-//   モジュール (ジョイスティック / エンコーダ等) の 5 方向キーと sensor-bindings は従来のまま。
+//   モジュール (ジョイスティック等) の 5 方向キーは従来のまま。
+//   エンコーダ (右回り / 左回り):
+//     BASE 縦スクロール (下 / 上)、SYMBOL 横スクロール (右 / 左)、
+//     FUNC_NUM 音量 (上げる / 下げる)、MOUSE タブ切替 (Ctrl+Tab 次 / Ctrl+Shift+Tab 前)。
+//     左右どちらのエンコーダも同じ動き。
 //   &tog_ls (layout-shift の切り替え) は FUNC_NUM の E の位置。
 //   BT_CLR は Nickey44A と同じく誤爆防止のため割り当てていない (消したいときは settings_reset)。
 //   ZMK Studio はロック無し (CONFIG_ZMK_STUDIO_LOCKING=n) なので &studio_unlock は置いていない。
@@ -48,6 +52,30 @@
     flavor = "balanced";
 };
 
+// エンコーダ 1 クリックで一定量スクロールさせる (加速なし)。
+&msc {
+    time-to-max-speed-ms = <0>;
+    acceleration-exponent = <0>;
+};
+
+/ {
+    behaviors {
+        enc_vscroll: enc_vscroll {
+            compatible = "zmk,behavior-sensor-rotate";
+            #sensor-binding-cells = <0>;
+            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
+            tap-ms = <30>;
+        };
+
+        enc_hscroll: enc_hscroll {
+            compatible = "zmk,behavior-sensor-rotate";
+            #sensor-binding-cells = <0>;
+            bindings = <&msc SCRL_RIGHT>, <&msc SCRL_LEFT>;
+            tap-ms = <30>;
+        };
+    };
+};
+
 / {
     keymap {
         compatible = "zmk,keymap";
@@ -63,7 +91,7 @@
 &none                 &none
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
+            sensor-bindings = <&enc_vscroll &enc_vscroll>;
         };
 
         layer_1 {
@@ -77,7 +105,7 @@
 &none                  &none
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
+            sensor-bindings = <&enc_hscroll &enc_hscroll>;
         };
 
         layer_2 {
@@ -91,7 +119,7 @@
 &none         &none
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
         layer_3 {
@@ -105,7 +133,7 @@
 &none         &none
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
+            sensor-bindings = <&inc_dec_kp LC(TAB) LC(LS(TAB)) &inc_dec_kp LC(TAB) LC(LS(TAB))>;
         };
     };
 };
