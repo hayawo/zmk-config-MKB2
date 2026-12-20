@@ -23,7 +23,7 @@ layers:
   - T
   - N
   - S
-  - {t: H, h: MOUSE}
+  - {t: H, h: ARROW}
   - ''''
   - LSHFT
   - Z
@@ -47,11 +47,11 @@ layers:
   - {t: '`', h: FUNC_NUM}
   - ScrLk
   - PrtSc
-  - ←
-  - ↑
+  - Undo
+  - Copy
   - ␣
-  - ↓
-  - →
+  - Paste
+  - Redo
   - Home
   - PgUp
   - ⏎
@@ -168,7 +168,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Plain
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -177,7 +177,7 @@ layers:
   - {t: ▽, type: trans}
   - ''
   - ''
-  MOUSE:
+  ARROW:
   - ESCAPE
   - ''
   - ''
@@ -185,9 +185,9 @@ layers:
   - ''
   - ''
   - ''
-  - 戻る
-  - ''
-  - 進む
+  - Home
+  - ↑
+  - End
   - ''
   - ''
   - {t: ▽, type: trans}
@@ -197,9 +197,9 @@ layers:
   - ''
   - ''
   - ''
-  - 左 クリック
-  - 中 クリック
-  - 右 クリック
+  - ←
+  - ↓
+  - →
   - {type: held}
   - ''
   - {t: ▽, type: trans}
@@ -227,7 +227,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Plain
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -239,3 +239,18 @@ layers:
 combos:
 - p: [36, 37]
   k: IME
+- p: [19, 20]
+  k: 左ｸﾘｯｸ
+  l: [BASE]
+- p: [20, 21]
+  k: 中ｸﾘｯｸ
+  l: [BASE]
+- p: [21, 22]
+  k: 右ｸﾘｯｸ
+  l: [BASE]
+- p: [7, 8]
+  k: 戻る
+  l: [BASE]
+- p: [9, 10]
+  k: 進む
+  l: [BASE]

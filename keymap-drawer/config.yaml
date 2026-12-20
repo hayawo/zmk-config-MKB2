@@ -4,14 +4,23 @@ parse_config:
     '&sys_reset': Reset
     '&bootloader': Boot
     '&caps_word': Caps Word
-    '&mkp MB1': 左 クリック
-    '&mkp MB2': 右 クリック
-    '&mkp MB3': 中 クリック
+    '&mkp MB1': 左ｸﾘｯｸ
+    '&mkp MB2': 右ｸﾘｯｸ
+    '&mkp MB3': 中ｸﾘｯｸ
     '&mkp MB4': 戻る
     '&mkp MB5': 進む
     '&tog_ls': Layout Shift
     '&kp SCROLLLOCK': ScrLk
     '&kp LA(GRAVE)': IME
+    '&kp LC(Z)': Undo
+    '&kp LC(Y)': Redo
+    '&kp LC(C)': Copy
+    '&kp LC(V)': Paste
+    '&kp LC(LS(V))': Plain
+    '&kp LEFT_ARROW': ←
+    '&kp RIGHT_ARROW': →
+    '&kp UP_ARROW': ↑
+    '&kp DOWN_ARROW': ↓
     '&kp PRINTSCREEN': PrtSc
     # モジュールの小さいキーに収まるよう短くする
     '&kp LEFT': ←
