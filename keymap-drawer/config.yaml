@@ -13,6 +13,9 @@ parse_config:
     '&kp SCROLLLOCK': ScrLk
     '&kp LA(GRAVE)': IME
     '&kp LC(Z)': Undo
+    '&kp LC(LEFT)': Ctl←
+    '&kp LC(RIGHT)': Ctl→
+    '&kp LA(ENTER)': Alt⏎
     '&kp LC(Y)': Redo
     '&kp LC(C)': Copy
     '&kp LC(V)': Paste

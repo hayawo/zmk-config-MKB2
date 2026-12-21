@@ -23,7 +23,8 @@
 //   左モジュールの 5 方向キー (スティック):
 //     BASE 左 Ctrl+Z / 右 Ctrl+Y / 上 Ctrl+C / 下 Ctrl+V、中央は Space。
 //     FUNC_NUM と ARROW では 下だけ Ctrl+Shift+V (書式なし貼り付け)、他は BASE と同じ。
-//   右モジュールの 5 方向キーは従来のまま。
+//   右モジュールの 5 方向キー (スティック):
+//     上 F2 (編集) / 中央 Enter / 下 Alt+Enter (セル内改行) / 左 Ctrl+← / 右 Ctrl+→ (単語単位の移動)。
 //   マウスボタン (BASE のコンボ):
 //     T+N 左クリック / N+S 中クリック / S+H 右クリック / W+R 戻る / Y+P 進む
 //   エンコーダ (右回り / 左回り):
@@ -159,7 +160,7 @@
 &kp LEFT_CONTROL      &kp E                 &kp I                 &kp A                 &kp O                 &kp MINUS             &kp K                 &kp T                 &kp N                 &kp S                 &lt ARROW H           &kp SQT
 &kp LSHFT             &kp Z                 &kp X                 &kp C                 &kp V                 &kp SEMICOLON         &kp G                 &kp D                 &kp M                 &kp J                 &kp B                 &kp NON_US_BACKSLASH
 &mo FUNC_NUM          &kp LEFT_WIN          &kp LEFT_ALT          &kp SPACE             &mo SYMBOL            &kp BSPC              &kp ENTER             &lt FUNC_NUM GRAVE    &kp SCROLLLOCK        &kp PRINTSCREEN
-&kp LC(Z)             &kp LC(C)             &kp SPACE             &kp LC(V)             &kp LC(Y)             &kp HOME              &kp PG_UP             &kp ENTER             &kp PG_DN             &kp END
+&kp LC(Z)             &kp LC(C)             &kp SPACE             &kp LC(V)             &kp LC(Y)             &kp LC(LEFT)          &kp F2                &kp ENTER             &kp LA(ENTER)         &kp LC(RIGHT)
 &none                 &none
             >;
 

@@ -52,11 +52,11 @@ layers:
   - ␣
   - Paste
   - Redo
-  - Home
-  - PgUp
+  - Ctl←
+  - F2
   - ⏎
-  - PgDn
-  - End
+  - Alt⏎
+  - Ctl→
   - ''
   - ''
   SYMBOL:
