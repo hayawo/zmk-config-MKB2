@@ -237,8 +237,9 @@ layers:
   - ''
   - ''
 combos:
-- p: [36, 37]
+- p: [13, 14]
   k: IME
+  l: [BASE]
 - p: [19, 20]
   k: 左ｸﾘｯｸ
   l: [BASE]
