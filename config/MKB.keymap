@@ -59,11 +59,13 @@
 };
 
 // エンコーダ 1 クリックで一定量スクロールさせる (加速なし)。
-// &msc の値は 1 秒あたりの量で、既定の 10 では 1 クリック (tap-ms = 30) が 0.3 ノッチになり
-// 何も送られない。1 クリックでおよそ 1〜2 ノッチになるよう上げている。
+// &msc の値は 1 秒あたりの量で、押している間 約 16ms ごとに量を計算して送る。
+// 既定の 10 では 1 クリックが 1 ノッチに届かず何も送られない。
+// 1 クリック = tap-ms 20 (計算 1 回分) x 70/秒 ≒ 1.1 → 1 ノッチになるようにしている。
+// (以前の tap-ms 30 / 100 だと計算が 2 回入り、1 クリックで 2〜3 ノッチ動いていた)
 // SCRL_UP などのマクロは使う場所で展開されるので、ここで値を差し替えれば効く。
 #undef ZMK_POINTING_DEFAULT_SCRL_VAL
-#define ZMK_POINTING_DEFAULT_SCRL_VAL 100
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 70
 
 &msc {
     time-to-max-speed-ms = <0>;
@@ -76,14 +78,14 @@
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
             bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
-            tap-ms = <30>;
+            tap-ms = <20>;
         };
 
         enc_hscroll: enc_hscroll {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
             bindings = <&msc SCRL_LEFT>, <&msc SCRL_RIGHT>;
-            tap-ms = <30>;
+            tap-ms = <20>;
         };
     };
 };
