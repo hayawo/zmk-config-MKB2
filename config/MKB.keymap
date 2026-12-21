@@ -32,7 +32,7 @@
 //     左右どちらのエンコーダも同じ動き。
 //     sensor-rotate の bindings は (時計回り, 反時計回り) の順だが、このエンコーダの配線では
 //     向きが逆に届くため、左回りの動作を先に書いている。
-//   コンボ: E + I の同時押しで Alt+` (IME 切替、BASE のみ)。
+//   コンボ: Esc + Q の同時押しで Alt+` (IME 切替、BASE のみ)。
 //   &tog_ls (layout-shift の切り替え) は FUNC_NUM の E の位置。
 //   BT_CLR は Nickey44A と同じく誤爆防止のため割り当てていない (消したいときは settings_reset)。
 //   ZMK Studio はロック無し (CONFIG_ZMK_STUDIO_LOCKING=n) なので &studio_unlock は置いていない。
@@ -94,11 +94,11 @@
         // BASE だけの文字キーのコンボ。文字の連打で誤爆しにくいよう、
         // 直前 150ms にキー入力があったときは発動しない (require-prior-idle-ms)。
 
-        // E + I: Alt+` (IME 切替)
+        // Esc + Q: Alt+` (IME 切替)
         combo_ime {
             timeout-ms = <40>;
             require-prior-idle-ms = <150>;
-            key-positions = <13 14>;
+            key-positions = <0 1>;
             bindings = <&kp LA(GRAVE)>;
             layers = <BASE>;
         };
