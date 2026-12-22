@@ -4,8 +4,8 @@
     "sha256": "e2099c75150ed38ccd66d4297160fd83f62eecf751199eb9b947bbdb706256fa"
   },
   "generated": {
-    ".config": "8a6a7e19c7574879a64ff9a2a172d6bb0d53159a56fdcbeb999a0a880d829334",
-    "zephyr.dts": "6c9dab0fa5f445efa6999fce967b708e8b0c660d272c3a1c54cfe115f7141439"
+    ".config": "acb47f99696381c991e31857e26eb96ec9f55007229f650e334ba2e971abe3c4",
+    "zephyr.dts": "4f6746fa390d96be55aef1f05b05a9527f87e1af457e657caad94d1df5d6a391"
   },
   "inputs": {
     "dependencies": {
@@ -323,7 +323,7 @@
       }
     },
     "source": {
-      "commit": "212a6f0332fa6a56cceac0b7a75e4ea5293f3a01",
+      "commit": "ddc2db600326a86678ec5deb344911025d782d40",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -335,7 +335,7 @@
       "untracked": {}
     }
   },
-  "run_id": "50768229670",
+  "run_id": "50958401442",
   "schema": 1,
   "target": {
     "artifact-name": "MKB_R_MODULE_JOY",
