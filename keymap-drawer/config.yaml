@@ -12,6 +12,8 @@ parse_config:
     '&tog_ls': Layout Shift
     '&kp SCROLLLOCK': ScrLk
     '&kp LA(GRAVE)': IME
+    '&ime_toggle': IME
+    '&alt_enter': Alt⏎
     '&kp LC(Z)': Undo
     '&kp LC(LEFT)': Ctl←
     '&kp LC(RIGHT)': Ctl→

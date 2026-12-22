@@ -74,6 +74,25 @@
 
 / {
     behaviors {
+        // 会社の仮想 PC (リモートデスクトップ) 対策。&kp LA(GRAVE) のように修飾キーと
+        // キーを同じ瞬間に送ると、接続先で Alt と ` が別々に届くことがある。
+        // Alt を押す → 30ms 待つ → キーを押して離す → 30ms 待つ → Alt を離す、と順に送る。
+        ime_toggle: ime_toggle {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <30>;
+            tap-ms = <30>;
+            bindings = <&macro_press &kp LALT>, <&macro_tap &kp GRAVE>, <&macro_release &kp LALT>;
+        };
+
+        alt_enter: alt_enter {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <30>;
+            tap-ms = <30>;
+            bindings = <&macro_press &kp LALT>, <&macro_tap &kp ENTER>, <&macro_release &kp LALT>;
+        };
+
         enc_vscroll: enc_vscroll {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
@@ -102,7 +121,7 @@
             timeout-ms = <40>;
             require-prior-idle-ms = <150>;
             key-positions = <0 1>;
-            bindings = <&kp LA(GRAVE)>;
+            bindings = <&ime_toggle>;
             layers = <BASE>;
         };
 
@@ -162,7 +181,7 @@
 &kp LEFT_CONTROL      &kp E                 &kp I                 &kp A                 &kp O                 &kp MINUS             &kp K                 &kp T                 &kp N                 &kp S                 &lt ARROW H           &kp SQT
 &kp LSHFT             &kp Z                 &kp X                 &kp C                 &kp V                 &kp SEMICOLON         &kp G                 &kp D                 &kp M                 &kp J                 &kp B                 &kp NON_US_BACKSLASH
 &mo FUNC_NUM          &kp LEFT_WIN          &kp LEFT_ALT          &kp SPACE             &mo SYMBOL            &kp BSPC              &kp ENTER             &lt FUNC_NUM GRAVE    &kp SCROLLLOCK        &kp PRINTSCREEN
-&kp LC(Z)             &kp LC(C)             &kp SPACE             &kp LC(V)             &kp LC(Y)             &kp LC(LEFT)          &kp F2                &kp ENTER             &kp LA(ENTER)         &kp LC(RIGHT)
+&kp LC(Z)             &kp LC(C)             &kp SPACE             &kp LC(V)             &kp LC(Y)             &kp LC(LEFT)          &kp F2                &kp ENTER             &alt_enter            &kp LC(RIGHT)
 &none                 &none
             >;
 
