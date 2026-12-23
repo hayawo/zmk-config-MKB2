@@ -52,5 +52,13 @@
         device = <&anin0>;
         // どのレイヤーでもスクロール (倒した向きに縦・横スクロール)。
         input-processors = <&zip_xy_to_scroll_mapper &scroll_runtime_input_processor>;
+
+        // SYMBOL (レイヤー 1) ではスクロールを 1/3 の速さにする。
+        // レイヤー別の設定は上の共通設定より先に適用されるので、スクロールに変える前の
+        // 動きを縮めている。速さを変えるときは 1 3 (= 1/3) の数字を変える。
+        symbol_slow {
+            layers = <1>;
+            input-processors = <&zip_xy_scaler 1 3>;
+        };
     };
 };
