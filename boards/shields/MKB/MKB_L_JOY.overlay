@@ -8,14 +8,16 @@
 };
 
 &left_encoder {
-    a-gpios = <&xiao_d 7 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
-    b-gpios = <&xiao_d 8 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+    // 回す向きが逆だったので A/B 相を入れ替えている。
+    a-gpios = <&xiao_d 8 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+    b-gpios = <&xiao_d 7 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
     steps = <3>;
     status = "okay";
 };
 
 &sensors {
-    triggers-per-rotation = <1>;
+    // 元は 1 (3 ステップで 1 回)。操作量が小さかったので 1 ステップごとに 1 回動くようにしている。
+    triggers-per-rotation = <3>;
 };
 
 / {
