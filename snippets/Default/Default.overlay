@@ -27,6 +27,15 @@
             layers = <2>;
             input-processors = <&zip_xy_scaler 0 1>;
         };
+
+        // ARROW (レイヤー 3) ではトラックボールの操作量を 1/3 にする。
+        // レイヤー別の設定は共通の設定の代わりに使われるので、共通の処理もここに書いている。
+        arrow-slow {
+            layers = <3>;
+            input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT|INPUT_TRANSFORM_Y_INVERT)>,
+                               <&zip_xy_scaler 1 3>,
+                               <&mouse_runtime_input_processor &scroll_runtime_input_processor>;
+        };
     };
 
     magnet_listener: magnet_listener {

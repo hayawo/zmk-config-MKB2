@@ -27,22 +27,21 @@
 //     上 F2 (編集) / 中央 Enter / 下 Alt+Enter (セル内改行) / 左 Ctrl+← / 右 Ctrl+→ (単語単位の移動)。
 //   マウスボタン (BASE のコンボ):
 //     T+N 左クリック / N+S 中クリック / S+H 右クリック / W+R 戻る / Y+P 進む
-//   エンコーダ (右回り / 左回り):
-//     BASE 縦スクロール (下 / 上)、SYMBOL 横スクロール (右 / 左)、
-//     FUNC_NUM 音量 (上げる / 下げる)、ARROW タブ切替 (Ctrl+Tab 次 / Ctrl+Shift+Tab 前)。
+//   エンコーダ: どのレイヤーでも音量 (右回りで上げる / 左回りで下げる)。
 //     左右どちらのエンコーダも同じ動き。
 //     bindings は (時計回り, 反時計回り) の順。回す向きの補正はモジュールごとの overlay で行う
 //     (エンコーダモジュール MKB_*_ENC.overlay は A/B 相を入れ替えて向きを合わせている)。
 //     アナログスティック＆薄型エンコーダモジュール (MKB_*_JOY) も同じ動作になる。
-//   アナログスティック (MKB_L_JOY): どのレイヤーでもスクロール。SYMBOL では 1/3 の速さ
-//     (MKB_L_JOY.overlay で設定)。
-//   コンボ: Esc + Q の同時押しで Alt+` (IME 切替、BASE のみ)。
+//   アナログスティック (MKB_L_JOY): どのレイヤーでもスクロール (MKB_L_JOY.overlay で設定)。
+//   トラックボール: ARROW 中は操作量 1/3 (snippets/Default/Default.overlay で設定)。
+//   コンボ: Q + L の同時押しで Alt+` (IME 切替、BASE のみ)。
 //   &tog_ls (layout-shift の切り替え) は FUNC_NUM の E の位置。
 //   BT_CLR は Nickey44A と同じく誤爆防止のため割り当てていない (消したいときは settings_reset)。
 //   ZMK Studio はロック無し (CONFIG_ZMK_STUDIO_LOCKING=n) なので &studio_unlock は置いていない。
 //
 // レイヤー番号は Default スニペットの入力リスナーと対応している:
-//   1 SYMBOL 中はトラックボールがスクロール、2 FUNC_NUM 中はトラックボールが矢印キーになる。
+//   1 SYMBOL 中はトラックボールがスクロール、2 FUNC_NUM 中はトラックボールが矢印キー、
+//   3 ARROW 中はトラックボールの操作量が 1/3 になる。
 //
 // レイヤー: 0 BASE / 1 SYMBOL / 2 FUNC_NUM / 3 ARROW
 
@@ -59,20 +58,6 @@
 &lt {
     quick-tap-ms = <300>;
     flavor = "balanced";
-};
-
-// エンコーダ 1 クリックで一定量スクロールさせる (加速なし)。
-// &msc の値は 1 秒あたりの量で、押している間 約 16ms ごとに量を計算して送る。
-// 既定の 10 では 1 クリックが 1 ノッチに届かず何も送られない。
-// 1 クリック = tap-ms 20 (計算 1 回分) x 70/秒 ≒ 1.1 → 1 ノッチになるようにしている。
-// (以前の tap-ms 30 / 100 だと計算が 2 回入り、1 クリックで 2〜3 ノッチ動いていた)
-// SCRL_UP などのマクロは使う場所で展開されるので、ここで値を差し替えれば効く。
-#undef ZMK_POINTING_DEFAULT_SCRL_VAL
-#define ZMK_POINTING_DEFAULT_SCRL_VAL 70
-
-&msc {
-    time-to-max-speed-ms = <0>;
-    acceleration-exponent = <0>;
 };
 
 / {
@@ -95,20 +80,6 @@
             tap-ms = <30>;
             bindings = <&macro_press &kp LALT>, <&macro_tap &kp ENTER>, <&macro_release &kp LALT>;
         };
-
-        enc_vscroll: enc_vscroll {
-            compatible = "zmk,behavior-sensor-rotate";
-            #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
-            tap-ms = <20>;
-        };
-
-        enc_hscroll: enc_hscroll {
-            compatible = "zmk,behavior-sensor-rotate";
-            #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_RIGHT>, <&msc SCRL_LEFT>;
-            tap-ms = <20>;
-        };
     };
 };
 
@@ -119,11 +90,11 @@
         // BASE だけの文字キーのコンボ。文字の連打で誤爆しにくいよう、
         // 直前 150ms にキー入力があったときは発動しない (require-prior-idle-ms)。
 
-        // Esc + Q: Alt+` (IME 切替)
+        // Q + L: Alt+` (IME 切替)
         combo_ime {
             timeout-ms = <40>;
             require-prior-idle-ms = <150>;
-            key-positions = <0 1>;
+            key-positions = <1 2>;
             bindings = <&ime_toggle>;
             layers = <BASE>;
         };
@@ -188,7 +159,7 @@
 &none                 &none
             >;
 
-            sensor-bindings = <&enc_vscroll &enc_vscroll>;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
         layer_1 {
@@ -202,7 +173,7 @@
 &none                  &none
             >;
 
-            sensor-bindings = <&enc_hscroll &enc_hscroll>;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
         layer_2 {
@@ -230,7 +201,7 @@
 &none            &none
             >;
 
-            sensor-bindings = <&inc_dec_kp LC(TAB) LC(LS(TAB)) &inc_dec_kp LC(TAB) LC(LS(TAB))>;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
     };
 };
