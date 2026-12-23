@@ -1,11 +1,11 @@
 {
   "artifact": {
     "name": "MKB_L_MODULE_LPPS.uf2",
-    "sha256": "b32609c8ed4da36a16fed36057fb575af82a4910322481bb6463b8bde5c6053d"
+    "sha256": "d18b9fa54c5d89fd70544fbd60c4931348f924ba8566ced7f2122cca0a92c793"
   },
   "generated": {
-    ".config": "b8ddba156c9a414ffe4fa8dba5ecfb62e9e743a410f6c81be61f1127e82b90dd",
-    "zephyr.dts": "cf2904a5ec6b4990a4b3bd7ac448a6b7f0a8841d5239d3e59c8c36928548a7bb"
+    ".config": "9f9ef88ee6293e0f3713bc11a37f29308bf1e1edd324bf288e90c1b4ec55b5f7",
+    "zephyr.dts": "8f46fe171bebc0cc1dcc4a13b434c19108545e2ed7028f3f060523d17ec4a4ea"
   },
   "inputs": {
     "dependencies": {
@@ -323,7 +323,7 @@
       }
     },
     "source": {
-      "commit": "5210516d35ad9983131480da556310896a91755d",
+      "commit": "a974ccfd6e7aa4d7a353f17d4b2794e4ba0bc3bb",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -335,7 +335,7 @@
       "untracked": {}
     }
   },
-  "run_id": "51310604897",
+  "run_id": "51329819147",
   "schema": 1,
   "target": {
     "artifact-name": "MKB_L_MODULE_LPPS",

@@ -1,11 +1,11 @@
 {
   "artifact": {
     "name": "MKB_L_MODULE_JOY.uf2",
-    "sha256": "8dee8ce75cdfe48cb42082b0bb52517a835f008082c8731d0f85fbce3b965274"
+    "sha256": "adb6c0c41012ef911dc0f51ca45f15c5495da552a9d49e067b0cfb93f1b40d14"
   },
   "generated": {
-    ".config": "00dd29d517a4eea866d6577ef6918930eaca2d45daa6752041020d99e2eae523",
-    "zephyr.dts": "a5611448505a228d92e84af68c45c722eebc6a795ae9022f545371c914d7a7b3"
+    ".config": "f1ad1f8a25ab4039b8e42d1927a5dc77ba7b65a6170466bb5d0243dabf4c1b83",
+    "zephyr.dts": "4ecab8227588d4e1db2f424662db3f31290577dadcf0917324ee894b6b588e93"
   },
   "inputs": {
     "dependencies": {
@@ -323,7 +323,7 @@
       }
     },
     "source": {
-      "commit": "5210516d35ad9983131480da556310896a91755d",
+      "commit": "a974ccfd6e7aa4d7a353f17d4b2794e4ba0bc3bb",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -335,7 +335,7 @@
       "untracked": {}
     }
   },
-  "run_id": "51310604897",
+  "run_id": "51329819147",
   "schema": 1,
   "target": {
     "artifact-name": "MKB_L_MODULE_JOY",
