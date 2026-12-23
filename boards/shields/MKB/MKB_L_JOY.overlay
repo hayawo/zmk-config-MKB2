@@ -30,7 +30,7 @@
             // 元は 1。スクロールが小さすぎたので 6 倍にしている。
             scale-multiplier = <6>;
             scale-divisor = <800>;
-            invert;
+            // 左右の向きを逆にするため invert を外している (上下はそのまま)。
             evt-type = <INPUT_EV_REL>;
             input-code = <INPUT_REL_X>;
         };
