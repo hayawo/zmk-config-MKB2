@@ -1,6 +1,8 @@
 &right_encoder{
-    a-gpios = <&xiao_d 7 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
-    b-gpios = <&xiao_d 8 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+    // A/B 相を入れ替えて、右回り (時計回り) がキーマップの sensor-bindings の
+    // 1 つ目の動作になるようにしている (EC12E2440301 の配線では逆向きに届くため)。
+    a-gpios = <&xiao_d 8 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+    b-gpios = <&xiao_d 7 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
     steps = <24>;
     status = "okay";
 };

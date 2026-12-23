@@ -31,8 +31,9 @@
 //     BASE 縦スクロール (下 / 上)、SYMBOL 横スクロール (右 / 左)、
 //     FUNC_NUM 音量 (上げる / 下げる)、ARROW タブ切替 (Ctrl+Tab 次 / Ctrl+Shift+Tab 前)。
 //     左右どちらのエンコーダも同じ動き。
-//     sensor-rotate の bindings は (時計回り, 反時計回り) の順だが、このエンコーダの配線では
-//     向きが逆に届くため、左回りの動作を先に書いている。
+//     bindings は (時計回り, 反時計回り) の順。回す向きの補正はモジュールごとの overlay で行う
+//     (エンコーダモジュール MKB_*_ENC.overlay は A/B 相を入れ替えて向きを合わせている)。
+//     アナログスティック＆薄型エンコーダモジュール (MKB_*_JOY) も同じ動作になる。
 //   コンボ: Esc + Q の同時押しで Alt+` (IME 切替、BASE のみ)。
 //   &tog_ls (layout-shift の切り替え) は FUNC_NUM の E の位置。
 //   BT_CLR は Nickey44A と同じく誤爆防止のため割り当てていない (消したいときは settings_reset)。
@@ -96,14 +97,14 @@
         enc_vscroll: enc_vscroll {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
+            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
             tap-ms = <20>;
         };
 
         enc_hscroll: enc_hscroll {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_LEFT>, <&msc SCRL_RIGHT>;
+            bindings = <&msc SCRL_RIGHT>, <&msc SCRL_LEFT>;
             tap-ms = <20>;
         };
     };
@@ -213,7 +214,7 @@
 &none          &none
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP &inc_dec_kp C_VOL_DN C_VOL_UP>;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
         layer_3 {
@@ -227,7 +228,7 @@
 &none            &none
             >;
 
-            sensor-bindings = <&inc_dec_kp LC(LS(TAB)) LC(TAB) &inc_dec_kp LC(LS(TAB)) LC(TAB)>;
+            sensor-bindings = <&inc_dec_kp LC(TAB) LC(LS(TAB)) &inc_dec_kp LC(TAB) LC(LS(TAB))>;
         };
     };
 };
