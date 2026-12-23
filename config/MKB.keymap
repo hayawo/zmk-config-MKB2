@@ -34,6 +34,7 @@
 //     bindings は (時計回り, 反時計回り) の順。回す向きの補正はモジュールごとの overlay で行う
 //     (エンコーダモジュール MKB_*_ENC.overlay は A/B 相を入れ替えて向きを合わせている)。
 //     アナログスティック＆薄型エンコーダモジュール (MKB_*_JOY) も同じ動作になる。
+//   アナログスティック (MKB_L_JOY): どのレイヤーでもスクロール (MKB_L_JOY.overlay で設定)。
 //   コンボ: Esc + Q の同時押しで Alt+` (IME 切替、BASE のみ)。
 //   &tog_ls (layout-shift の切り替え) は FUNC_NUM の E の位置。
 //   BT_CLR は Nickey44A と同じく誤爆防止のため割り当てていない (消したいときは settings_reset)。
