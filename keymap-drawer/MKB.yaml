@@ -37,16 +37,16 @@ layers:
   - J
   - B
   - \
-  - FUNC_NUM
-  - LEFT WIN
   - LEFT ALT
+  - LEFT WIN
+  - FUNC_NUM
   - ␣
   - SYMBOL
   - BSPC
   - ⏎
-  - {t: '`', h: FUNC_NUM}
   - ScrLk
   - PrtSc
+  - '`'
   - Undo
   - Copy
   - ␣
@@ -155,9 +155,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
-  - {t: ▽, type: trans}
   - LEFT GUI
+  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
