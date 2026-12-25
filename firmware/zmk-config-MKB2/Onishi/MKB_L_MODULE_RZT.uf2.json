@@ -1,11 +1,11 @@
 {
   "artifact": {
     "name": "MKB_L_MODULE_RZT.uf2",
-    "sha256": "8c87de6eb65a8692ae21665ea2a29472afc15030d0948c27fc62e2899d4be5a4"
+    "sha256": "ba8f921a5cfcab93400225db7a646bc37ecfb28ca2469af0be8cb911f17b557c"
   },
   "generated": {
     ".config": "2df9d2ca79183834151269c628c73ac48e016032baf5fe2cab727234f705386d",
-    "zephyr.dts": "b1e4b04c9813483eb87756484765a886a577a1339e50d47e41e41124cddbcb87"
+    "zephyr.dts": "73a004ce27d4a57367a879e5e86dc1e243779d8a774b66313de224e4be05d347"
   },
   "inputs": {
     "dependencies": {
@@ -323,7 +323,7 @@
       }
     },
     "source": {
-      "commit": "2e3927d634da2ca798ae0c9c0f906527da04c23f",
+      "commit": "0a04736fc414c206d8077dcd15705bb0d29af061",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -335,7 +335,7 @@
       "untracked": {}
     }
   },
-  "run_id": "51334950215",
+  "run_id": "51710559960",
   "schema": 1,
   "target": {
     "artifact-name": "MKB_L_MODULE_RZT",
