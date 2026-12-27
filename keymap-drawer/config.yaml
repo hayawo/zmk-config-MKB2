@@ -22,6 +22,15 @@ parse_config:
     '&kp LC(C)': Copy
     '&kp LC(V)': Paste
     '&kp LC(LS(V))': Plain
+    '&kp LG(Z)': Undo
+    '&kp LG(C)': Copy
+    '&kp LG(V)': Paste
+    '&kp LG(LS(Z))': Redo
+    '&kp LA(LEFT)': Opt←
+    '&kp LA(RIGHT)': Opt→
+    '&kp LG(LA(LS(V)))': Plain
+    '&kp LC(SPACE)': IME
+    '&kp LEFT_GUI': Cmd/Win
     '&kp LEFT_ARROW': ←
     '&kp RIGHT_ARROW': →
     '&kp UP_ARROW': ↑
