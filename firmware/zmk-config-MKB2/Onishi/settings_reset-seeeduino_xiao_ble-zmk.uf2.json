@@ -4,7 +4,7 @@
     "sha256": "871b797a69ad3bd6b5f6f660800da42cb97f165ea62655ca4b3782f2d4abdd96"
   },
   "generated": {
-    ".config": "ef1df2774f5a345c94df8e53069856899be677172bdf2b7f767053c9b43d0a1c",
+    ".config": "49e076b6a52a870be4ff7704acc1aab847be0495b4ab8b2b698086eba444e654",
     "zephyr.dts": "f426f9c71a41e958a5e8186e8ff085a6d39d0d3bcb65fa3982cb59a5f3d30ec0"
   },
   "inputs": {
@@ -323,7 +323,7 @@
       }
     },
     "source": {
-      "commit": "0a04736fc414c206d8077dcd15705bb0d29af061",
+      "commit": "0f8a71450de4978c227a3e3c9c4c807e684b0c91",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -335,7 +335,7 @@
       "untracked": {}
     }
   },
-  "run_id": "51710559960",
+  "run_id": "52189045701",
   "schema": 1,
   "target": {
     "board": "seeeduino_xiao_ble",
