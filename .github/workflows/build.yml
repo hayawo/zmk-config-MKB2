@@ -22,6 +22,9 @@ on:
       - "snippets/**"
       - "build.yaml"
       - "zephyr/module.yml"
+      - "src/**"
+      - "Kconfig"
+      - "CMakeLists.txt"
       - ".github/workflows/build.yml"
 
 permissions:
