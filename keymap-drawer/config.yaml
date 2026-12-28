@@ -28,6 +28,8 @@ parse_config:
     '&kp LG(LS(Z))': Redo
     '&kp LA(LEFT)': Opt←
     '&kp LA(RIGHT)': Opt→
+    '&kp LG(LEFT)': Cmd←
+    '&kp LG(RIGHT)': Cmd→
     '&kp LG(LA(LS(V)))': Plain
     '&kp LC(SPACE)': IME
     '&kp LEFT_GUI': Cmd/Win
